@@ -17,7 +17,7 @@ $ /home/me/devel/jupyter-tweak/bin activate
 $ pip3 install jupyter
 ```
 
-**Remark**: the interesting network code is in: `jupyter_client/session.py`
+**Remark**: the interesting network code is in: `notebook/base/zmqhandlers.py` and `jupyter_client/session.py`
 
 ## pzmq (and/or other quicklisp dependencies to tweak)
 
